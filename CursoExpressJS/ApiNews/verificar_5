@@ -1,0 +1,67 @@
+
+  1. Obtener todos los Estados (GET)
+
+   * Método: GET
+   * URL: http://localhost:3000/api/states
+
+  Qué deberías ver: En Postman, deberías recibir una
+  respuesta con un status 200 OK y un cuerpo (body) que es       
+  un array de objetos JSON, donde cada objeto es un estado       
+  de tu base de datos.
+
+  2. Crear un nuevo Estado (POST)
+
+   * Método: POST
+   * URL: http://localhost:3000/api/states
+   * Body: En la pestaña "Body", selecciona "raw" y "JSON",      
+     y escribe algo como:
+
+   1     {
+   2         "nombre": "Nuevo Estado",
+   3         "abreviacion": "NE"
+   4     }
+
+  Qué deberías ver: Deberías recibir una respuesta con un        
+  status 201 Created y el cuerpo de la respuesta debería
+  ser el objeto del nuevo estado que acabas de crear, con        
+  su id y otros campos.
+
+  3. Obtener un Estado por ID (GET)
+
+   * Método: GET
+   * URL: http://localhost:3000/api/states/1 (reemplaza 1        
+     con el id de un estado que exista)
+
+  Qué deberías ver: Deberías recibir una respuesta con un        
+  status 200 OK y el cuerpo de la respuesta debería ser el       
+  objeto del estado con el id que solicitaste.
+
+  4. Actualizar un Estado (PUT)
+
+   * Método: PUT
+   * URL: http://localhost:3000/api/states/1 (reemplaza 1        
+     con el id del estado que quieres actualizar)
+   * Body: En la pestaña "Body", selecciona "raw" y "JSON",      
+     y escribe algo como:
+
+   1     {
+   2         "nombre": "Estado Actualizado"
+   3     }
+
+  Qué deberías ver: Deberías recibir una respuesta con un        
+  status 200 OK y el cuerpo de la respuesta debería ser el       
+  objeto del estado con el nombre actualizado.
+
+  5. Eliminar un Estado (DELETE)
+
+   * Método: DELETE
+   * URL: http://localhost:3000/api/states/1 (reemplaza 1        
+     con el id del estado que quieres eliminar)
+  Qué deberías ver: Deberías recibir una respuesta con un
+  status 200 OK y un mensaje como {"message": "Estado 
+  eliminado (lógicamente) con éxito"}.
+
+  Si puedes realizar estas operaciones en Postman para los
+  diferentes recursos (states, users, profiles, categories,
+   news), significa que tu API está funcionando
+  correctamente.

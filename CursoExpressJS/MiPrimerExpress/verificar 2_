@@ -1,0 +1,47 @@
+✦ Para verificar el funcionamiento del archivo app.js que        
+  creé, debes hacer lo siguiente:
+
+   1. Ejecuta el servidor desde la carpeta
+      CursoExpressJS/MiPrimerExpress con el comando:
+   1     node app.js
+      Verás el mensaje "Servidor escuchando en el puerto 3000"   
+   en tu consola.
+
+   2. Verifica las rutas usando un navegador web o una
+      herramienta como Postman o Thunder Client:
+
+       * Middleware: Por cada una de las siguientes peticiones   
+         que realices, debes ver un nuevo mensaje en la consola  
+          que dice "SE HA REALIZADO UNA SOLICITUD".
+
+       * Ruta de Estados:
+           * URL: http://localhost:3000/estados
+           * Resultado esperado: Un arreglo JSON con 5 estados   
+             de México.
+   1           ["Jalisco","Nuevo León","Yucatán",
+     "Veracruz","Chiapas"]
+
+       * Ruta de Números Pares:
+           * URL: http://localhost:3000/numeros-pares
+           * Resultado esperado: Un arreglo JSON con los
+             primeros 10 números pares.
+   1           [2,4,6,8,10,12,14,16,18,20]
+
+       * Ruta de Comparación:
+           * URL (ejemplo 1):
+             http://localhost:3000/comparar/10/10
+           * Resultado esperado (ejemplo 1): Un objeto JSON      
+             que indica que los números son iguales.
+
+   1           {"sonIguales":true}
+           * URL (ejemplo 2):
+             http://localhost:3000/comparar/10/5
+           * Resultado esperado (ejemplo 2): Un objeto JSON      
+             que indica que los números no son iguales.
+   1           {"sonIguales":false}
+
+       * Ruta de Error:
+           * URL: http://localhost:3000/error
+           * Resultado esperado: Un código de estado 503 y un    
+             mensaje de error en formato JSON.
+   1           {"mensaje":"SERVIDOR EN MANTENIMIENTO"

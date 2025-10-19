@@ -1,0 +1,45 @@
+1. Inicia el servidor:
+       * Navega a la carpeta
+         CursoExpressJS/TeoriaInformacionRutas.
+       * Ejecuta el comando: node app.js.
+       * La consola mostrará: Servidor iniciado en el puerto     
+         3000.
+
+   2. Prueba las siguientes rutas con un navegador o una
+      herramienta como Postman:
+
+       * Obtener todos los usuarios (y filtrar):
+           * Petición: GET a
+             http://localhost:3000/api/usuarios
+           * Verifica: Debes recibir un arreglo con 5
+             objetos de usuario.
+           * Prueba el filtro: GET a
+             http://localhost:3000/api/usuarios?nombre=Math      
+           * Verifica: Debes recibir un arreglo que contenga     
+             solo al usuario "Math Jhon".
+
+       * Obtener un usuario por ID:
+           * Petición: GET a
+             http://localhost:3000/api/usuarios/3
+           * Verifica: Debes recibir el objeto del usuario       
+             con id: 3 ("Peter Jones").
+
+       * Agregar un nuevo usuario:
+           * Petición: POST a
+             http://localhost:3000/api/usuarios
+           * Cuerpo (Body) en formato JSON:
+   1             {
+   2                 "nombre": "Tony Stark",
+   3                 "edad": 45
+   4             }
+           * Verifica: Debes recibir como respuesta el nuevo     
+             usuario creado, ahora con un id (por ejemplo,       
+             id: 6). Si después vuelves a pedir todos los        
+             usuarios, verás 6 en total.
+
+       * Eliminar un usuario:
+           * Petición: DELETE a
+             http://localhost:3000/api/usuarios/4
+           * Verifica: Debes recibir un mensaje de
+             confirmación. Si después pides todos los
+             usuarios, el usuario con id: 4 ("Bruce Wayne")
